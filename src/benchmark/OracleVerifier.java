@@ -121,5 +121,7 @@ public class OracleVerifier {
 
     public static void main(String[] args) {
         verifyAll(new ReferenceOracle(60));
+        verifyAll(new engine.TreeSetEngine(60));
+        verifyAll(new engine.LazyHeapEngine(60));
     }
 }
