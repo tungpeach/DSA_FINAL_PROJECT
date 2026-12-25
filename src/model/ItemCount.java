@@ -15,7 +15,7 @@ public class ItemCount {
     public boolean equals(Object o) {
         if (this == o) return true;
         if (!(o instanceof ItemCount other)) return false;
-        return count == other.count && Objects.equals(itemId, other.itemId);
+        return this.count == other.count && Objects.equals(this.itemId, other.itemId);
     }
 
     @Override

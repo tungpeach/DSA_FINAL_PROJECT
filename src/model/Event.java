@@ -8,9 +8,4 @@ public class Event {
         this.timestamp = timestamp;
         this.itemId = itemId;
     }
-
-    @Override
-    public String toString() {
-        return "(" + timestamp + ", " + itemId + ")";
-    }
 }
