@@ -180,7 +180,8 @@ public class MainFrame extends JFrame {
 
     private void burst() {
         for (int i = 0; i < 150; i++) {
-            push(new Event(now, i % 5 == 0 ? "Tennis" : "Football"));
+            String item = (csv != null) ? "sports" : (i % 5 == 0 ? "Tennis" : "Football");
+            push(new Event(now, item));
         }
         log.append("t=" + now / 1000 + "s  *** INJECT BURST (sports) ***\n");
         refresh();

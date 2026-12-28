@@ -2,7 +2,8 @@ package benchmark;
 
 import engine.TrendingEngine;
 import model.Event;
-
+import engine.LazyHeapEngine;
+import engine.TreeSetEngine;
 import java.io.BufferedWriter;
 import java.io.File;
 import java.io.FileWriter;
@@ -146,7 +147,9 @@ public class BenchmarkRunner {
 
     public static void main(String[] args) throws IOException {
         List<TrendingEngine> engines = List.of(
-                new ReferenceOracle(60)
+                new ReferenceOracle(60),
+                new TreeSetEngine(60),
+                new LazyHeapEngine(60)
         );
         runFullSuite(engines, "results/benchmark_results.csv");
     }
